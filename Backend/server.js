@@ -1,0 +1,12 @@
+const express = require("express");
+
+app = require("./app");
+
+
+app.get("/", (req, res) => {
+  res.send("Backend working");
+});
+
+app.listen(3000, () => {
+  console.log("Server running on port 3000");
+});
